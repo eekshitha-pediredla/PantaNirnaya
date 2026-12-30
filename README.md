@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RythuLabham (రైతు లాభం)
 ### AI-Powered Voice-First Agricultural Selling Decision Support Platform
 
@@ -172,3 +173,6 @@ Open `http://localhost:5173`. Vite proxies `/api` requests straight to `http://l
 - Voice-first navigation with large touch targets (≥48px), audio readout buttons, minimal jargon, and an **Assisted Mode** for RBK/FPO/village volunteers.
 - Future scope: IVR telephone access for farmers without smartphones (not claimed as currently implemented).
 - Never guarantees prices or financial outcomes — always labels calculations as **estimated net returns**.
+=======
+# PantaNirnaya
+>>>>>>> d96374073ecb9ca2bcc6aec3b9a2e6f907ba6636
